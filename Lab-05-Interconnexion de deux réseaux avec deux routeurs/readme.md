@@ -209,6 +209,7 @@ end
 ```
 
 Cette commande indique à R1 que pour atteindre le réseau 192.168.2.0/24, il doit transmettre les paquets au routeur R2, dont l'adresse est 10.0.0.2.
+![Architecture projet](ip_route_r1.png)
 
 Il faut maintenant effectuer la même opération sur R2 afin qu'il puisse renvoyer les réponses vers le réseau de PC0.
 
