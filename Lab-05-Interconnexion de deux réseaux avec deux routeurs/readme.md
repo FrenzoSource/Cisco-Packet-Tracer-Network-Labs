@@ -112,6 +112,8 @@ exit
 
 Cette interface permet au routeur de communiquer avec les appareils du réseau 192.168.1.0/24.
 
+
+
 Je configure maintenant l'interface qui sera reliée au second routeur :
 
 ```bash
@@ -128,6 +130,8 @@ Je termine la configuration :
 ```bash
 end
 ```
+![Architecture projet](config_R1.png)
+
 
 ### 4. Configuration du second routeur (R2)
 
@@ -165,7 +169,7 @@ Je termine également avec :
 end
 ```
 
-Les deux routeurs possèdent maintenant une adresse IPv4 sur leur liaison commune.
+***Les deux routeurs possèdent maintenant une adresse IPv4 sur leur liaison commune.***
 
 ### 5. Vérification de la connexion entre les deux routeurs
 
@@ -228,7 +232,9 @@ Je peux maintenant vérifier les routes présentes dans chaque routeur avec :
 show ip route
 ```
 ![Architecture projet](ip_route_r1.png)
-Les routes statiques doivent apparaître avec la lettre `S`. Ici, la commande a été taper à partir du routeur R1.
+
+Les routes statiques doivent apparaître avec la lettre `S`. 
+Ici, la commande a été taper à partir du routeur R1.
 
 ### 7. Test de communication entre les deux réseaux
 
