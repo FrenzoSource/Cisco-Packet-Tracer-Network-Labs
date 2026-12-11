@@ -209,7 +209,7 @@ end
 ```
 
 Cette commande indique à R1 que pour atteindre le réseau 192.168.2.0/24, il doit transmettre les paquets au routeur R2, dont l'adresse est 10.0.0.2.
-![Architecture projet](ip_route_r1.png)
+
 
 Il faut maintenant effectuer la même opération sur R2 afin qu'il puisse renvoyer les réponses vers le réseau de PC0.
 
@@ -227,8 +227,8 @@ Je peux maintenant vérifier les routes présentes dans chaque routeur avec :
 ```bash
 show ip route
 ```
-
-Les routes statiques doivent apparaître avec la lettre `S`.
+![Architecture projet](ip_route_r1.png)
+Les routes statiques doivent apparaître avec la lettre `S`. Ici, la commande a été taper à partir du routeur R1.
 
 ### 7. Test de communication entre les deux réseaux
 
