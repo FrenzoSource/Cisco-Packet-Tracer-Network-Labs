@@ -44,7 +44,7 @@ Le réseau sera composé de :
 ### 1. Création de la topologie
 
 Après avoir ajouter les élèments nécessaire dans Cisco Packet Tracer nous obtenons l'architecture suivante:
-
+![architecture projet](architecture_avantospf.png)
 
 ### 2. Configuration des interfaces réseau
 
@@ -111,6 +111,8 @@ network 192.168.3.0 0.0.0.255 area 0
 network 10.0.0.4 0.0.0.3 area 0
 ```
 
+![activation_ospf_r1](activation_ospf_r1.png)
+
 Les trois routeurs utilisent ici la zone OSPF 0 (*Area 0*).
 
 ### 5. Vérification des voisins OSPF
@@ -122,6 +124,7 @@ show ip ospf neighbor
 ```
 Ainsi j'ai pu obtenir le résultat suivant concernant R1:
 
+![voisins_ospf_r1](r1_voisins_ospf.png)
 
 
 ### 6. Vérification des tables de routage
@@ -131,6 +134,7 @@ Afficher les routes connues par chaque routeur :
 ```bash
 show ip route
 ```
+![table_routage_r1_ospf](table_routage_r1.png)
 
 Les routes apprises grâce à OSPF sont identifiées par la lettre `O`.
 Cela permet de vérifier que les réseaux distants ont bien été découverts automatiquement.
