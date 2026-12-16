@@ -172,3 +172,26 @@ show ip ospf neighbor
 Voici une capture d'écran plsu précise sur l'architecture obtenu jusqu'a maintenant:
 
 ![architecture projet](architecture2.png)
+
+
+### 6. Modification du coût OSPF
+
+Grace a une lecture de documentation j'ai appris qu'il était possible de modifier le coût des liaison directe entre les routeurs. Pour tester cela je décide donc de modifier le coût de la liaison directe entre R1 et R3 afin d'influencer le choix du meilleur chemin.
+
+Sur R1, voici l'enchainement de commandes:
+
+![modification cout ospf_R1](config_ospf_cost_r1.png)
+
+
+Sur R3 :
+
+![modification cout ospf_R3](config_ospf_cost_r3.png)
+
+En augmentant le coût de cette liaison, je souhaite forcer OSPF à privilégier le chemin passant par R2 pour atteindre le réseau distant.
+
+Je vérifie le changement de route avec :
+
+![modification cout ospf](cout_ospf.png)
+
+Ici sur cette Screenshot représentant les résultats obtenu on peut voir que la route emprunté pour accéder à l'ordinateur (192.168.3.10) à partir de R1 ne passe plus directement
+par la liaisaon R1-R3 mais plutôt par la liasion R1-R2-R3 car cette dernière à un cout OSPF plus faible que la première.
