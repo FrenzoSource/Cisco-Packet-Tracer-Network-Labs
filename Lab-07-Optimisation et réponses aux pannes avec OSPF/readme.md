@@ -160,3 +160,15 @@ network 10.0.0.8 0.0.0.3 area 0
 
 Les trois routeurs utilisent la zone OSPF 0 (*Area 0*).
 Une fois la configuration terminée, je vérifie que les voisins OSPF sont tous correctement établis.
+
+
+### 5. Vérification des voisins et des tables de routage
+
+Par la suite je vérifie les relations de voisinage entre les routeurs avec la commande :
+
+```bash
+show ip ospf neighbor
+```
+Voici une capture d'écran plsu précise sur l'architecture obtenu jusqu'a maintenant:
+
+![architecture projet](architecture2.png)
