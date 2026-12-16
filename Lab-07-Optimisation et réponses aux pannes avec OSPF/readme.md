@@ -229,3 +229,12 @@ La configuration fonctionne correctement car la communication entre les deux mac
 
 Pour terminer, je pourrai réactiver la liaison avec la commande `no shutdown` et observer le retour à la topologie initiale.
 
+## 📚 Remarque
+
+Ce TP me permettra d'approfondir mes connaissances sur le protocole OSPF et de mieux comprendre la manière dont il sélectionne les meilleurs chemins.
+
+J'ai également eu l'occasion de découvrir les notions de coût, de redondance et de convergence.
+
+Enfin, la simulation d'une panne ma permis de mieux comprendre l'intérêt du routage dynamique par rapport à une configuration reposant uniquement sur des routes statiques.
+
+⭐ Niveau de difficulté : ⭐⭐⭐☆☆
