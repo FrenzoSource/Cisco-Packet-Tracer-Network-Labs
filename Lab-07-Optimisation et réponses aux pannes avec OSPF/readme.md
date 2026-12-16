@@ -195,3 +195,37 @@ Je vérifie le changement de route avec :
 
 Ici sur cette Screenshot représentant les résultats obtenu on peut voir que la route emprunté pour accéder à l'ordinateur (192.168.3.10) à partir de R1 ne passe plus directement
 par la liaisaon R1-R3 mais plutôt par la liasion R1-R2-R3 car cette dernière à un cout OSPF plus faible que la première.
+
+
+### 7. Simulation d'une panne réseau
+
+Pour terminer, je vais simuler une panne en désactivant la liaison directe entre R1 et R3.
+
+Sur R1 :
+
+```bash
+configure terminal
+interface gigabitEthernet 0/2
+shutdown
+exit
+```
+
+Je pourrai alors observer le comportement d'OSPF et vérifier si les routeurs utilisent automatiquement le chemin alternatif passant par R2.
+
+Pour cela, je vais consulter à nouveau les voisins OSPF et les tables de routage :
+
+```bash
+show ip ospf neighbor
+show ip route
+```
+
+Je vais également effectuer de nouveaux tests de connectivité depuis PC0 vers PC2 :
+
+```bash
+ping 192.168.3.10
+```
+
+La configuration fonctionne correctement car la communication entre les deux machines est rétablie après la convergence d'OSPF, en passant par R2.
+
+Pour terminer, je pourrai réactiver la liaison avec la commande `no shutdown` et observer le retour à la topologie initiale.
+
