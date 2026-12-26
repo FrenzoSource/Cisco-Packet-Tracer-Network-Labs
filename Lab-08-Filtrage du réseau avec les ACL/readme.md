@@ -210,6 +210,8 @@ ping 192.168.2.10
 
 **Objectif :** vérifier que les trois réseaux communiquent correctement avant l'ajout des règles de filtrage.
 
+
+
 ## Exercice 2 - Mise en place d'une ACL standard
 
 **Situation proposé :**
@@ -269,6 +271,7 @@ no access-list 10
 end
 ```
 
+
 ## Exercice 3 - Mise en place d'une ACL étendue
 
 **Situation :**
@@ -327,6 +330,7 @@ no access-list 100
 end
 ```
 
+
 ## Exercice 4 - Filtrage selon le protocole ICMP
 
 **Situation :**
@@ -380,6 +384,7 @@ no access-list 101
 
 end
 ```
+
 
 ## Exercice 5 - Filtrage selon les ports TCP
 
@@ -465,8 +470,7 @@ Les compteurs affichés par `show access-lists` permettent notamment d'observer 
 - Différence entre les directions Inbound et Outbound.
 - Filtrage selon les adresses IP source et destination.
 - Filtrage selon les protocoles ICMP, TCP et UDP.
-- Filtrage selon les ports TCP.
-- Interaction entre les ACL et le routage dynamique OSPF.
+
 ---
 
 ## 📚 Remarque
