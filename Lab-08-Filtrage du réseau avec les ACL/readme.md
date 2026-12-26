@@ -468,3 +468,9 @@ Les compteurs affichés par `show access-lists` permettent notamment d'observer 
 - Filtrage selon les ports TCP.
 - Interaction entre les ACL et le routage dynamique OSPF.
 ---
+
+## 📚 Remarque
+
+Ce TP m'a vraiment plu et permet de découvrir comment filtrer un réseau de manière optimal. 
+
+⭐ Niveau de difficulté : ⭐⭐⭐☆☆
