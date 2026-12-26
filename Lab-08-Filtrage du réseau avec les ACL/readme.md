@@ -364,8 +364,8 @@ Depuis PC0 :
 ```text
 ping 192.168.3.10
 ```
-
-Vérifier que les requêtes ICMP sont bloquées.
+![Schéma ICMP](/schema_blocage_icmp.png)
+Le schéma ci-dessus nous montre à quel endroit eu lieu un blocage lors du protocole ICMP.
 
 **Nettoyage :**
 
